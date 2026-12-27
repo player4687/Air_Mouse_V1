@@ -11,10 +11,10 @@
 
  This uses a 3D printed body which I made in FreeCAD (A Modeling software)
 
-## Why I made this?
+### Why I made this?
  I was scrolling reels and I landed on one reel where a person had made a mouse which can detect finger gesture and click and move the cursor in complete air. I found it really really cool and decided to make it.
 
-2. Features
+## 2. Features
 ----------------------
  (i) Motion based cursor control
  (ii) supports both Wireless Wired 
@@ -27,12 +27,12 @@
  (x) Very cool to wear and show.
 
 
-3. How to use
+## 3. How to use
 ------------------
 Wear it in your hands, the main body stays on back of your hand. The wires get connected to a bend sensor and it get attached to your finger. 
 You move your hand to move the cursor. You bend your Index finger for left click and Middle finger for right click. 
 
-4. Voice commands: 
+## 4. Voice commands: 
  Forward: The forward button 
  Backward: Backs, The backward button
  Increase DPI: Increases sensivity
